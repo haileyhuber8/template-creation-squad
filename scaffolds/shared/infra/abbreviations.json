@@ -1,0 +1,17 @@
+{
+  "resourceGroup": "rg-",
+  "appService": "app-",
+  "containerApp": "ca-",
+  "containerAppsEnvironment": "cae-",
+  "functionApp": "func-",
+  "keyVault": "kv-",
+  "storageAccount": "st",
+  "cosmosDbAccount": "cosmos-",
+  "openAiAccount": "oai-",
+  "searchService": "srch-",
+  "appInsights": "appi-",
+  "logAnalyticsWorkspace": "log-",
+  "managedIdentity": "id-",
+  "servicePlan": "plan-",
+  "containerRegistry": "cr"
+}

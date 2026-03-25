@@ -1,0 +1,27 @@
+{
+  "name": "node-express-azure-service",
+  "version": "1.0.0",
+  "description": "Express TypeScript service scaffold for Azure deployment",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "@azure/identity": "^4.4.0",
+    "@azure/openai": "^2.1.0",
+    "@azure/monitor-opentelemetry": "^1.7.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "vitest": "^2.0.0"
+  }
+}
